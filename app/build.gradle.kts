@@ -1,6 +1,6 @@
 plugins {
     id("com.android.application")
-    id("org.【entity-jetbrains¦canonical_name=JetBrains】.kotlin.android")
+    id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
